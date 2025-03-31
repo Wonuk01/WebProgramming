@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/WebProgramming2/static/css/main.59c3022a.css",
+    "main.js": "/WebProgramming2/static/js/main.24f5f22e.js",
+    "static/js/453.c8124762.chunk.js": "/WebProgramming2/static/js/453.c8124762.chunk.js",
+    "static/media/짱구.png": "/WebProgramming2/static/media/짱구.7392aa9c9406cc53e310.png",
+    "index.html": "/WebProgramming2/index.html",
+    "main.59c3022a.css.map": "/WebProgramming2/static/css/main.59c3022a.css.map",
+    "main.24f5f22e.js.map": "/WebProgramming2/static/js/main.24f5f22e.js.map",
+    "453.c8124762.chunk.js.map": "/WebProgramming2/static/js/453.c8124762.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59c3022a.css",
+    "static/js/main.24f5f22e.js"
+  ]
+}
